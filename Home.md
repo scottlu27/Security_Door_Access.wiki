@@ -3,6 +3,7 @@
  # What is this project about?
 
 This project uses RFID or bluetooth that connects to phone to open the door.
+![](https://github.com/scottlu27/Security_Door_Access/blob/master/387.JPG?raw=true)
 
 #Why doing this project?
 
